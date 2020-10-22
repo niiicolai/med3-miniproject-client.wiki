@@ -8,11 +8,16 @@ The meeting also contained an evaluation of the next sprint related to assigning
 - [#1 Connect to server](https://github.com/niiicolai/med3-miniproject-client/issues/1)
 - [#2 Close Connection](https://github.com/niiicolai/med3-miniproject-client/issues/2)
 ### Retrospective summary:
-Missing
+1. The close connection couldn't not be completed without some functionality for sending a command. (*Moved to sprint 2*)
 
 ## Sprint 2
-- [#3 Send a message to server](https://github.com/niiicolai/med3-miniproject-client/issues/3)
-- [#6 Read a message from the server](https://github.com/niiicolai/med3-miniproject-client/issues/6)
+##### First Edition
+- [#3 Send and receive messages to/from server](https://github.com/niiicolai/med3-miniproject-client/issues/3)
+- [#2 Close Connection (Moved from sprint 1)](https://github.com/niiicolai/med3-miniproject-client/issues/2)
+##### Second Edition
+- **Sprint update:** To both read and write messages at the same time, it is decided to read and write in threads instead.
+- [#6 Read a message from the server in a thread](https://github.com/niiicolai/med3-miniproject-client/issues/6)
+- [#7 Write a message to the server in a thread](https://github.com/niiicolai/med3-miniproject-client/issues/7)
 ### Retrospective summary:
 Missing
 
