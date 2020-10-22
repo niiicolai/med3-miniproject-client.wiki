@@ -22,5 +22,6 @@ The meeting also contained an evaluation of the next sprint related to assigning
 Missing
 
 ## Sprint 3
+- [#8 Client info object](https://github.com/niiicolai/med3-miniproject-client/issues/8)
 ### Retrospective summary:
 Missing
