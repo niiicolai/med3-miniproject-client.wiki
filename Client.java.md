@@ -14,3 +14,5 @@ Missing description
 
 `static void start`:
 Missing description
+
+### UML Class diagram
