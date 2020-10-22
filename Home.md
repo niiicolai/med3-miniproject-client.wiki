@@ -1,2 +1,8 @@
-Welcome to the med3-miniproject-client wiki!
+Missing description
 
+### Client.java
+Missing description
+
+### UML Use case diagram
+
+### UML sequence diagram
