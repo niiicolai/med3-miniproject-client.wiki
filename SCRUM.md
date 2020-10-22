@@ -8,7 +8,7 @@ The meeting also contained an evaluation of the next sprint related to assigning
 - [#1 Connect to server](https://github.com/niiicolai/med3-miniproject-client/issues/1)
 - [#2 Close Connection](https://github.com/niiicolai/med3-miniproject-client/issues/2)
 ### Retrospective summary:
-1. The close connection couldn't not be completed without some functionality for sending a command. (*Moved to sprint 2*)
+1. The close connection couldn't be completed without some functionality for sending a command. (*Moved to sprint 2*)
 
 ## Sprint 2
 ##### First Edition
