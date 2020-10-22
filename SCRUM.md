@@ -18,11 +18,12 @@ The meeting also contained an evaluation of the next sprint related to assigning
 - **Sprint update:** To both read and write messages at the same time, it is decided to read and write in threads instead.
 - [#6 Read a message from the server in a thread](https://github.com/niiicolai/med3-miniproject-client/issues/6)
 - [#7 Write a message to the server in a thread](https://github.com/niiicolai/med3-miniproject-client/issues/7)
-- [#9 Close data streams in threads when connection close](https://github.com/niiicolai/med3-miniproject-client/issues/9)
+- [#9 Close data streams in threads when the connection close](https://github.com/niiicolai/med3-miniproject-client/issues/9)
 ### Retrospective summary:
 Missing
 
 ## Sprint 3
 - [#8 Client info object](https://github.com/niiicolai/med3-miniproject-client/issues/8)
+- [#10 Allow the client to specify the IP address and PORT before connecting](https://github.com/niiicolai/med3-miniproject-client/issues/10)
 ### Retrospective summary:
 Missing
