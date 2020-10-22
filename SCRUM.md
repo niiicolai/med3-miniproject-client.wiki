@@ -12,6 +12,7 @@ Missing
 
 ## Sprint 2
 - [#3 Send a message to server](https://github.com/niiicolai/med3-miniproject-client/issues/3)
+- [#6 Read a message from the server](https://github.com/niiicolai/med3-miniproject-client/issues/6)
 ### Retrospective summary:
 Missing
 
