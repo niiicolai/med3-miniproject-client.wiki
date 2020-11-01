@@ -27,4 +27,4 @@ new Thread(read).start();
 ```
 
 ## Diagram
-
+![Read class diagram](https://i.ibb.co/CmQVQWR/Read-Class.png)
