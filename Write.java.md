@@ -28,6 +28,7 @@ A method that can be used to the send value of a `String` provided as an argumen
 
 ## Usage
 ```java
+// socket = Socket, read = Read
 var write = new Write(socket, read);
 new Thread(write).start();
 ```
