@@ -3,7 +3,7 @@
 The class `Write` is created to add the ability to message a connected socket within a `Thread`.
 It implements the `Runnable` `interface`, where the run method is derived from and overridden.
 Besides being able to write to the connected socket, the `Write` class also implements the ability
-to close the connection, when a user enters the specified exit command.
+to close the connection, when a user enters the specified exit command. The class depends on the program implementing the `Read`, `Client`, and `Setup` classes, and cannot exist without.
 
 `private DataOutputStream out`: <br/>
 A reference to a data stream object being used to send data to the connected `Socket`.
@@ -25,6 +25,9 @@ The overridden `run` method from the `Runnable` `interface`. When executed, it s
  
 `public void message(String msg)`: <br/>
 A method that can be used to the send value of a `String` provided as an argument to the `Write` object's referred `Socket` connection. The method also checks if the user enters the exit command and executes the derived `stop()` method as explained above.
+
+
+
 
 ## Usage
 ```java
