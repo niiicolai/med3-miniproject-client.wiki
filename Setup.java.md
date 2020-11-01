@@ -12,6 +12,9 @@ Default constructor, however, it is not necessary to instantiate an instance of 
 `public static int port`: <br/>
 Missing description
 
+`public static String host`: <br/>
+Missing description
+
 `public static String name`: <br/>
 Missing description
 
