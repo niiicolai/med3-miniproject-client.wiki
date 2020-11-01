@@ -9,7 +9,7 @@ The class depends on the program implementing the `Read`, `Client`, `ClientThrea
 
 ## Constructors
 `public Write(Socket socket, Read read)`: <br/>
-The class' constructor. It requires both a `Socket` and `Read` object to be instantiated.
+The class' constructor. It requires both a `Socket` and `Read` object to be instantiated before instantiating the `Write` object.
 
 ## Properties
 `private DataOutputStream out`: <br/>
