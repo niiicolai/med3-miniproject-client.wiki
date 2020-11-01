@@ -2,7 +2,7 @@
 The Read class is used to read server messages within a `Thread`. It implements the `Runnable` `interface` through its parent class `ClientThread` and it derives and overrides the method `run()` from the `Runnable` `interface`.
 
 ## Dependencies
-The class only depends on the program implementing the `ClientThread` class and cannot exist without.
+The class only depends on the program implementing the `ClientThread` class and cannot be used without.
 
 ## Constructors
 `public Read(Socket socket)`: <br/>
