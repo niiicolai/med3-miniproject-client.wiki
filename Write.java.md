@@ -39,3 +39,4 @@ new Thread(write).start();
 ```
 
 ## Diagram
+![Write class diagram](https://i.ibb.co/mvNq80n/Write-Class.png)
