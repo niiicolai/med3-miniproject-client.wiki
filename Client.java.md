@@ -1,18 +1,41 @@
+## Summary
 Missing class summary
 
-`static int port`:
+## Dependencies
+
+## Constructors
+`Client()`: <br/>
+Default constructor, however, it is not necessary to instantiate an instance of this class due to it only serving functionally `static`.
+
+## Properties
+`private static final String welcomeMsg`: <br/>
 Missing description
 
-`static String host`:
+`private static final String connectionErrorMsg`: <br/>
 Missing description
 
-`static Socket socket`:
+`private static Socket socket`: <br/>
 Missing description
 
-`static void main`:
+## Methods
+`private static void start()`: <br/>
 Missing description
 
-`static void start`:
+`private static void reset()`: <br/>
 Missing description
 
-### UML Class diagram
+`public static void setup()`: <br/>
+Missing description
+
+`public static void stop()`: <br/>
+Missing description
+
+`public static void main(String[] args)`: <br/>
+Missing description
+
+## Usage
+```java
+// Missing code
+```
+
+## Diagram
