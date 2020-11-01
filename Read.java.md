@@ -13,7 +13,7 @@ The only constructor within the class. Requires a `Socket` to be instantiated be
 A reference to a data stream being used to read messages from the server.
 
 `private static String serverPrefix`: <br/>
-A reference to a `String` with the value of a prefix used to clarify within the console, that the current printed message is from the server.
+A reference to a `String` with the value of a prefix used to clarify within the console, that the current printed message is from the server. This is declared `static`, because it is not necessary for each instance of `Read` to have its own `serverPrefix`.
 
 ## Methods
 `public void run()`: <br/>
