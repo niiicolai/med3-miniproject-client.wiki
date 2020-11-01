@@ -5,7 +5,7 @@ Besides being able to write to the connected socket, the `Write` class also impl
 to close the connection, when a user enters the specified exit command. 
 
 ## Dependencies
-The class depends on the program implementing the `Read`, `Client`, `ClientThread`, and `Setup` classes, and cannot exist without.
+The class depends on the program implementing the `Read`, `Client`, `ClientThread`, and `Setup` classes, and cannot be used without them.
 
 ## Constructors
 `public Write(Socket socket, Read read)`: <br/>
