@@ -2,6 +2,7 @@
 Missing class summary
 
 ## Dependencies
+The class depends on the program implementing the `Read`, `Write`, and `Setup` classes and cannot be used without them.
 
 ## Constructors
 `Client()`: <br/>
