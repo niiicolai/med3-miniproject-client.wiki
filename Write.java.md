@@ -27,5 +27,9 @@ The overridden `run` method from the `Runnable` `interface`. When executed, it s
 A method that can be used to the send value of a `String` provided as an argument to the `Write` object's referred `Socket` connection. The method also checks if the user enters the exit command and executes the derived `stop()` method as explained above.
 
 ## Usage
+```java
+var write = new Write(socket, read);
+new Thread(write).start();
+```
 
 ## Class diagram
