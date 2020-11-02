@@ -9,8 +9,15 @@
 7. Open as many Clients as needed to test the communication between the different clients.
 
 ## Usage
-When first starting the client you are asked to type in your name, host and port.
+When first starting the client you are asked to type in your name, host, and port.
 1. Type in the name you want to represent you when chatting with the other clients.
 2. Type in the host. In this case, you should type in "localhost" otherwise it won't work.
 3. Type in the port. The port should be typed in with four numbers. Remember that if two clients have different ports they won't be able to chat. The default port is "6666" so that should be typed in. If another port is needed it will work with that typed in.
 4. When the above steps are followed type in "help" and follow the instructions.
+
+## Demo
+The client repository contains a demo of the final result.
+1. [Open the video at the file location](https://github.com/niiicolai/med3-miniproject-client/blob/main/Demo.mp4)
+2. Press the "Download" button to save it as a local file
+3. Open it using a video player software
+
