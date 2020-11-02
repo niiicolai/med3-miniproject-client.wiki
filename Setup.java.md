@@ -10,13 +10,13 @@ Default constructor, however, it is not necessary to instantiate an instance of 
 
 ## Properties
 `public static int port`: <br/>
-A reference to an `int` which contains the user inputted port number
+A reference to an `int` which contains the user input port number
 
 `public static String host`: <br/>
-A reference to a `String` which contains the user inputted host name
+A reference to a `String` which contains the user input host name
 
 `public static String name`: <br/>
-A reference to a `String` which contains the user inputted name
+A reference to a `String` which contains the user input name
 
 `private static final String setupNameMsg`: <br/>
 A reference to a `String` which contains a message to the user
