@@ -1,3 +1,7 @@
+## Summary
+Missing class summary
+
+## Constructors
 
 ## Properties
 `private boolean stopped;`
@@ -11,7 +15,10 @@ public method that returns the boolean stopped
 `public void stop`
 public method that sets `stopped` to the value true
 
-
+## Usage
+```java
+// Missing code
+```
 
 
 
