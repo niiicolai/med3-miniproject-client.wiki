@@ -16,14 +16,15 @@ When the Client is running you need to type in three different types of informat
 4. You are now up and running. Type in help for more information regarding the usage.
 
 You can open as many clients as you want in order to chat with yourself. Or follow the guide on another PC to be able to chat via. the LAN. Note that the firewall of your PC may prevent you from doing so.
+
 ## [Client.java](https://github.com/niiicolai/med3-miniproject-client/wiki/Client.java)
-Missing description
+The Client starts the setup flow and afterwards it makes a TCP connection to the specified port and host.
 
 ## [Setup.java](https://github.com/niiicolai/med3-miniproject-client/wiki/Setup.java)
 Allows the user to specify a host and port when starting the program
 
 ## [ClientThread.Java](https://github.com/niiicolai/med3-miniproject-client/wiki/ClientThread.Java)
-Missing description
+Gives a stop functionality to the Read and Write classes, and are the parent class for these.
 
 ## [Write.java](https://github.com/niiicolai/med3-miniproject-client/wiki/Write.java)
 Adds the ability to let the user send messages within a `Thread`. <br/>
