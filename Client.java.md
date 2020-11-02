@@ -1,5 +1,5 @@
 ## Summary
-Missing class summary
+The `Client` starts the setup flow and afterwards it makes a TCP connection to the specified port
 
 ## Dependencies
 The class depends on the program implementing the `Read`, `Write`, and `Setup` classes and cannot be used without them.
