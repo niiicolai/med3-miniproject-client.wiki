@@ -10,31 +10,31 @@ Default constructor, however, it is not necessary to instantiate an instance of 
 
 ## Properties
 `public static int port`: <br/>
-A reference to an `int` which contains the user input port number
+A reference to an int which contains the user input port number
 
 `public static String host`: <br/>
-A reference to a `String` which contains the user input host name
+A reference to a string which contains the user input host name
 
 `public static String name`: <br/>
-A reference to a `String` which contains the user input name
+A reference to a string which contains the user input name
 
 `private static final String setupNameMsg`: <br/>
-A reference to a `String` which contains a message to the user
+A reference to a string which contains a prompt message to the user
 
 `private static final String setupNameError`: <br/>
-A reference to a `String` which contains a message to the user should the user give the wrong type of input
+A reference to a string which contains an error message to the user should the user give the wrong type of input
 
 `private static final String setupHostMsg`: <br/>
-A reference to a `String` which contains a message to the user
+A reference to a string which contains a prompt message to the user
 
 `private static final String setupHostError`: <br/>
-A reference to a `String` which contains a message to the user should the user give the wrong type of input
+A reference to a string which contains a error messageto the user should the user give the wrong type of input
 
 `private static final String setupPortMsg`: <br/>
-A reference to a `String` which contains a message to the user
+A reference to a string which contains a prompt message to the user
 
 `private static final String setupPortError`: <br/>
-A reference to a `String` which contains a message to the user should the user give the wrong type of input
+A reference to a string which contains a error message to the user should the user give the wrong type of input
 
 ## Methods
 `public static void setupName()`: <br/>
