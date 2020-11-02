@@ -20,5 +20,4 @@ A setter used by `Read` and `Write` to stop the classes.
 
 
 ## Diagram
-<a href="https://imgbb.com/%22%3E"><img src="https://i.ibb.co/nc7RxPV/Client-Thread.png" alt="Client-Thread" border="0"></a>
-
+<a href="https://i.ibb.co/nc7RxPV/Client-Thread.png"><img src="https://i.ibb.co/nc7RxPV/Client-Thread.png" alt="Client-Thread" border="0"></a>
