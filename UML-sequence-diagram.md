@@ -1,1 +1,1 @@
-![Client Sequence Diagram](https://i.ibb.co/LYVc4py/client-Sequence-Diagram.png)
+![Client Sequence Diagram](https://i.ibb.co/rZYYzqn/client-Sequence-Diagram.png)
