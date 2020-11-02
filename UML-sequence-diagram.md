@@ -1,1 +1,1 @@
-Missing
+![Client Sequence Diagram](https://i.ibb.co/gJQmGSz/client-Sequence-Diagram.png)
