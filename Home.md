@@ -11,7 +11,7 @@ A description of how to download, install, and use the client.
 SCRUM is used to manage this project, a more specified description of the process can be seen on the SCRUM page.
 
 ## [Communication Protocol](https://github.com/niiicolai/med3-miniproject-client/wiki/Communication-Protocol)
-Missing description
+To enable internet communication between the server and client, the server provides a TCP service using the ServerSocket class, which the client connects to, using the Socket class.
 
 ## [Client.java](https://github.com/niiicolai/med3-miniproject-client/wiki/Client.java)
 The Client starts the setup flow and afterward it makes a TCP connection to the specified port and host.
