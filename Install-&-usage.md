@@ -4,7 +4,7 @@
 2. The Client.jar file should be placed in a folder on your desktop together with the Sever.
 3. Make sure that java is installed since not having it installed could cause some problems.
 4. Open the start menu. type in "cmd" and press enter.
-5. In the cmd type in "-jar C:\Users\your_Username_here\Desktop\Name_of_folder_here".
+5. In the cmd type in "java -jar C:\Users\your_Username_here\Desktop\Name_of_folder_here".
 6. The Client is now running. Note that the server needs to be started before the client.
 7. Open as many Clients as needed to test the communication between the different clients.
 
