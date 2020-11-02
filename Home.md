@@ -34,6 +34,9 @@ Used to read, format, and print messages from the connected server within a `Thr
 ## [SCRUM](https://github.com/niiicolai/med3-miniproject-client/wiki/SCRUM)
 Missing description
 
+## [Communication Protocol](https://github.com/niiicolai/med3-miniproject-client/wiki/Communication-Protocol)
+Missing description
+
 ## UML Class diagram
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/NYtrpCt/Class-Diagram-Client.png" alt="Class-Diagram-Client" border="0"></a>
 
