@@ -38,7 +38,7 @@ A reference to a `String` which contains a message to the user should the user g
 
 ## Methods
 `public static void setupName()`: <br/>
-Missing description
+A method which shows the `setupHostMsg`to the user and usesthe the imported `scanner` class to read user input. The `try` statement is used with the `nextLine()` method in order to test whether the user has inputted a `String` or not. The `catch` statement is then uses to show the `setupNameError` should the user not have inputted a `String`
 
 `public static void setupHost()`: <br/>
 Missing description
