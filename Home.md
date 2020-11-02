@@ -35,7 +35,7 @@ Used to read, format, and print messages from the connected server within a `Thr
 Missing description
 
 ## UML Class diagram
-Missing diagram
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/NYtrpCt/Class-Diagram-Client.png" alt="Class-Diagram-Client" border="0"></a>
 
 ## UML Use case diagram
 <a href="https://ibb.co/chs4Bzh"><img src="https://i.ibb.co/MkJFvqk/Client-Use-Case.png" alt="Client-Use-Case" border="0"></a>
