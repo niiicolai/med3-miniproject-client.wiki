@@ -51,6 +51,10 @@ A method which shows the `setupPortMsg`to the user and uses the the imported `sc
 Setup.setupName();
 Setup.setupHost();
 Setup.setupPort();
+
+var name = Setup.name; // => username ("Jens", etc.)
+var host = Setup.host; // => host ("localhost", etc.)
+var port = Setup.port; // => port (6666, etc.)
 ```
 
 ## Diagram
