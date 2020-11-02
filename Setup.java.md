@@ -10,31 +10,31 @@ Default constructor, however, it is not necessary to instantiate an instance of 
 
 ## Properties
 `public static int port`: <br/>
-Missing description
+A reference to an `int` which contains the user inputted port number
 
 `public static String host`: <br/>
-Missing description
+A reference to a `String` which contains the user inputted host name
 
 `public static String name`: <br/>
-Missing description
+A reference to a `String` which contains the user inputted name
 
 `private static final String setupNameMsg`: <br/>
-Missing description
+A reference to a `String` which contains a message to the user
 
 `private static final String setupNameError`: <br/>
-Missing description
+A reference to a `String` which contains a message to the user should the user give the wrong type of input
 
 `private static final String setupHostMsg`: <br/>
-Missing description
+A reference to a `String` which contains a message to the user
 
 `private static final String setupHostError`: <br/>
-Missing description
+A reference to a `String` which contains a message to the user should the user give the wrong type of input
 
 `private static final String setupPortMsg`: <br/>
-Missing description
+A reference to a `String` which contains a message to the user
 
 `private static final String setupPortError`: <br/>
-Missing description
+A reference to a `String` which contains a message to the user should the user give the wrong type of input
 
 ## Methods
 `public static void setupName()`: <br/>
