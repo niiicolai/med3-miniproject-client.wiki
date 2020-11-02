@@ -33,7 +33,7 @@ Adds the ability to let the user send messages within a `Thread`. <br/>
 Used to read, format, and print messages from the connected server within a `Thread`. <br/>
 
 ## [SCRUM](https://github.com/niiicolai/med3-miniproject-client/wiki/SCRUM)
-Missing description
+SCRUM is used to manage this project, a more specified description of the process can be seen on the SCRUM page.
 
 ## [Communication Protocol](https://github.com/niiicolai/med3-miniproject-client/wiki/Communication-Protocol)
 Missing description
