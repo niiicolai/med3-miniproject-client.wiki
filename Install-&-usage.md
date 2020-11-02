@@ -6,7 +6,7 @@
 4. Open the start menu. type in "cmd" and press enter.
 5. In the cmd type in "java -jar C:\Users\your_Username_here\Desktop\Name_of_folder_here\Client.jar".
 6. The Client is now running. Note that the server needs to be started before the client.
-7. Open as many Clients as needed to test the communication between the different clients.
+7. Open as many Clients as needed to test the communication between the different clients ([Max 10](https://github.com/niiicolai/med3-miniproject-server/blob/main/Miniproject/src/org/example/server/NetworkService.java#L12)).
 
 ## Usage
 When first starting the client you are asked to type in your name, host, and port.
