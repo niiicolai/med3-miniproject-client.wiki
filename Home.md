@@ -8,7 +8,7 @@ Missing description
 Missing description
 
 ## [Setup.java](https://github.com/niiicolai/med3-miniproject-client/wiki/Setup.java)
-Missing description
+Allows the user to specify a host and port when starting the program
 
 ## [ClientThread.Java](https://github.com/niiicolai/med3-miniproject-client/wiki/ClientThread.Java)
 Missing description
