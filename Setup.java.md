@@ -1,5 +1,5 @@
 ## Summary
-Missing class summary
+The `setup` class is used to allow to select a host and port when starting the program. The user is able to type in their name, IP adress and port and will get error messages should the user enter incorrect information such as not entering a valid IP adress or not entering a number when specifying a port.
 
 ## Dependencies
 The class does not depend on the other classes written for this program.
