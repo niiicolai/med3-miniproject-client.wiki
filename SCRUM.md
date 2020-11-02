@@ -1,4 +1,4 @@
-## Day 0
+## First meeting
 The first step was to identify what user-stories were necessary to implement within the client of the mini-project. <br/> 
 Each of the identified user-story was added to the repositories as issues and divided into 3 sprints as milestones. 
 ##### Sprint Retrospective
