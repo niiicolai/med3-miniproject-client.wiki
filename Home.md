@@ -27,6 +27,7 @@ Missing diagram
 
 ## UML Use case diagram
 Missing diagram
+<a href="https://ibb.co/chs4Bzh"><img src="https://i.ibb.co/MkJFvqk/Client-Use-Case.png" alt="Client-Use-Case" border="0"></a>
 
 ## UML sequence diagram
 Missing diagram
