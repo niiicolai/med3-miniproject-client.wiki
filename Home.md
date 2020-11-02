@@ -7,14 +7,20 @@ A link to the server's wiki.
 ## [Install & usage](https://github.com/niiicolai/med3-miniproject-client/wiki/Install-&-usage)
 A description of how to download, install, and use the client.
 
+## [SCRUM](https://github.com/niiicolai/med3-miniproject-client/wiki/SCRUM)
+SCRUM is used to manage this project, a more specified description of the process can be seen on the SCRUM page.
+
+## [Communication Protocol](https://github.com/niiicolai/med3-miniproject-client/wiki/Communication-Protocol)
+Missing description
+
 ## [Client.java](https://github.com/niiicolai/med3-miniproject-client/wiki/Client.java)
-The Client starts the setup flow and afterwards it makes a TCP connection to the specified port and host.
+The Client starts the setup flow and afterward it makes a TCP connection to the specified port and host.
 
 ## [Setup.java](https://github.com/niiicolai/med3-miniproject-client/wiki/Setup.java)
 Allows the user to specify a host and port when starting the program
 
 ## [ClientThread.Java](https://github.com/niiicolai/med3-miniproject-client/wiki/ClientThread.Java)
-Gives a stop functionality to the Read and Write classes, and are the parent class for these.
+Gives a stop functionality to the Read and Write classes, and is the parent class for these.
 
 ## [Write.java](https://github.com/niiicolai/med3-miniproject-client/wiki/Write.java)
 Adds the ability to let the user send messages within a `Thread`. <br/>
@@ -22,17 +28,11 @@ Adds the ability to let the user send messages within a `Thread`. <br/>
 ## [Read.java](https://github.com/niiicolai/med3-miniproject-client/wiki/Write.java)
 Used to read, format, and print messages from the connected server within a `Thread`. <br/>
 
-## [SCRUM](https://github.com/niiicolai/med3-miniproject-client/wiki/SCRUM)
-SCRUM is used to manage this project, a more specified description of the process can be seen on the SCRUM page.
+## [UML Class diagram](https://github.com/niiicolai/med3-miniproject-client/wiki/UML-Class-diagram)
+A link to the client's Class diagram.
 
-## [Communication Protocol](https://github.com/niiicolai/med3-miniproject-client/wiki/Communication-Protocol)
-Missing description
+## [UML Use Case diagram](https://github.com/niiicolai/med3-miniproject-client/wiki/UML-Use-Case-diagram)
+A link to the client's Use Case diagram.
 
-## UML Class diagram
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/NYtrpCt/Class-Diagram-Client.png" alt="Class-Diagram-Client" border="0"></a>
-
-## UML Use case diagram
-<a href="https://ibb.co/chs4Bzh"><img src="https://i.ibb.co/MkJFvqk/Client-Use-Case.png" alt="Client-Use-Case" border="0"></a>
-
-## UML sequence diagram
-Missing diagram
+## [UML Sequence diagram](https://github.com/niiicolai/med3-miniproject-client/wiki/UML-sequence-diagram)
+A link to the client's Sequence diagram.
