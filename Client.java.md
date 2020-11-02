@@ -36,7 +36,7 @@ Runs the client.
 
 ## Usage
 ```java
-// Missing code
+Client.setup();
 ```
 
 ## Diagram
