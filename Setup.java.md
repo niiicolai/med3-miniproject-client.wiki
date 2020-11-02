@@ -55,4 +55,4 @@ Setup.setupName();
 ```
 
 ## Diagram
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/kc43yDF/Setup.png" alt="Setup" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/MRFyXmP/Setup.png" alt="Setup" border="0"></a>
