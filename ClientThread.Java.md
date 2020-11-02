@@ -1,5 +1,5 @@
 ## Summary
-Missing class summary
+Gives a stop functionality to the `Read` and `Write` classes, and are the parent class for these.
 
 ## Constructors
 
