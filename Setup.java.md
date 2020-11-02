@@ -49,8 +49,8 @@ A method which shows the `setupPortMsg`to the user and uses the the imported `sc
 ## Usage
 ```java
 Setup.setupName();
-        Setup.setupHost();
-        Setup.setupPort();
+Setup.setupHost();
+Setup.setupPort();
 ```
 
 ## Diagram
