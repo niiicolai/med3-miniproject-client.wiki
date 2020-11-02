@@ -47,7 +47,6 @@ A method which shows the `setupHostMsg`to the user and uses the the imported `sc
 A method which shows the `setupPortMsg`to the user and uses the the imported `scanner` class to read user input. The `try` statement is used with the `nextInt()` method in order to test whether the user has inputted an `Int` or not. The `catch` statement is then uses to show the `setupPortError` should the user not have inputted a `String`
 
 ## Usage
-The Setup class contains several final string objects containing messages to the user. Non final strings are used to contain the user input. The methods are called in sequence, with the setupName method being the first. The user first being prompted to enter their name, then the try statement checking if the input was a string. Should the input not be a string, the catch statement will display an error message to the user and the user can attempt to make an input again. Once a valid input has been registered, the user will be prompted to enter a host name, which works the same way as the previous method. Finally the user will be prompted to enter a port number, which is different to setupName and setupHost methods in that the setupPort method requires an int to be inputted rather than a string.
 ```java
 Setup.setupName();
         Setup.setupHost();
