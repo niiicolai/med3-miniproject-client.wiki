@@ -52,3 +52,4 @@ A method which shows the `setupPortMsg`to the user and uses the the imported `sc
 ```
 
 ## Diagram
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/WHKMQ9T/Setup.png" alt="Setup" border="0"></a>
