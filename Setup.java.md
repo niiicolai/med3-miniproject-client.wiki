@@ -41,7 +41,7 @@ A reference to a `String` which contains a message to the user should the user g
 A method which shows the `setupNameMsg`to the user and uses the the imported `scanner` class to read user input. The `try` statement is used with the `nextLine()` method in order to test whether the user has inputted a `String` or not. The `catch` statement is then uses to show the `setupNameError` should the user not have inputted a `String`
 
 `public static void setupHost()`: <br/>
-A method which shows the `setupHostMsg`to the user and uses the the imported `scanner` class to read user input. The `try` statement is used with the `nextLine()` method in order to test whether the user has inputted a `String` or not. The `catch` statement is then uses to show the `setupNameError` should the user not have inputted a `String`
+A method which shows the `setupHostMsg`to the user and uses the the imported `scanner` class to read user input. The `try` statement is used with the `nextLine()` method in order to test whether the user has inputted a `String` or not. The `catch` statement is then uses to show the `setupHostError` should the user not have inputted a `String`
 
 `public static void setupPort()`: <br/>
 A method which shows the `setupPortMsg`to the user and uses the the imported `scanner` class to read user input. The `try` statement is used with the `nextInt()` method in order to test whether the user has inputted an `Int` or not. The `catch` statement is then uses to show the `setupPortError` should the user not have inputted a `String`
