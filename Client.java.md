@@ -40,4 +40,4 @@ Missing description
 ```
 
 ## Diagram
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/p0q71N1/Client.png" alt="Client" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/M9xLJmD/Client.png" alt="Client" border="0"></a>
